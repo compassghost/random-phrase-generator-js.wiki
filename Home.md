@@ -14,4 +14,4 @@ window.onload = async function() {
 	document.getElementById("random").innerHTML = generateRandom(); //sets the final text
 }
 ```
-A short script like this will allow you to create a sentence of the format: _A shapely spy with a stocky tray_, taking into account articles changing from a to an for vowels. Inputs need only be line-separated lists or arrays to create a fully randomized output, which is created by calling `generateRandom()`
+This script will allow you to create a sentence of the format: _A shapely spy with a stocky tray_, taking into account articles changing from a to an for vowels. Inputs need only be line-separated lists or arrays to create a fully randomized output, which is created by calling `generateRandom()`
